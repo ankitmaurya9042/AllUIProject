@@ -1,0 +1,79 @@
+<div class="login-box">
+  <form #userForm="ngForm" (ngSubmit)="getUserformData(usersForm.value)">
+    <h1>PiSoft Login</h1>
+    <div class="input-box">
+      <span class="icon"></span>
+      <label class="hedingNameLable">Name </label><span class="spanColon">:</span>
+      <input type="text" name="name" id="name" class="input" placeholder="Enter your name" required ngModel>
+    </div>
+    <div class="input-box">
+      <span class="icon"></span>
+      <label class="hedingNameLable">Roal </label><span class="spanColon">:</span>
+      <input type="text" name="roal" id="roal" class="input" placeholder="Enter your Roal" required ngModel>
+    </div>
+    <div class="input-box">
+      <span class="icon"></span>
+      <label class="hedingNameLable">Email </label> <span class="spanColon">:</span>
+      <input type="email" name="email" id="email" class="input" placeholder="Enter your Email" required ngModel>
+    </div>
+    <div class="input-box">
+      <span class="icon"></span>
+      <label class="hedingNameLable">Password </label> <span class="spanColon">:</span>
+      <input type="password" name="password" id="password" class="input" placeholder="Enter your Password" required ngModel>
+    </div>
+    <div class="input-box">
+      <span class="icon"></span>
+      <label class="hedingNameLable">Date </label> <span class="spanColon">:</span>
+      <input type="Date" name="date" id="date" class="input" required ngModel>
+    </div>
+    <div class="input-box">
+      <span class="icon"></span>
+      <label class="hedingNameLable">Bonas </label> <span class="spanColon">:</span>
+      <input type="number" name="bonas" id="bonas"  class="input" placeholder="Enter mobile bonas" required ngModel>
+    </div>
+   
+    <div class="input-box">
+      <span class="icon"></span>
+      <label class="hedingNameLableCkeckBox">Are you eligiable?</label><span class="spanColonChekBox">:</span>
+      <input type="checkbox" name="eligiable?" id="eligiable?" class="checkboxInput" required ngModel>
+    </div>
+
+    <div class="input-box">
+      <span class="icon"></span>
+      <label class="hedingNameLableRadio">Gender</label><span class="spanColonRedio1">:</span> &nbsp; 
+      <label class="hedingNameLableRadio">Male </label>
+      <!-- if type with name provide in input for redio botton then any one selecte otherwise not   -->
+      <input type="radio" name="redio" id="redio1" required ngModel> &nbsp;
+      <label class="hedingNameLableRadio">Femail </label>
+      <input type="radio" name="redio" id="redio2" required ngModel>&nbsp;
+      <label class="hedingNameLableRadio">Other </label>
+      <input type="radio" name="redio" id="redio3" required ngModel>
+    </div>
+
+    <div class="input-box">
+      <span class="icon"></span>
+      <label class="hedingNameLableRadio">Select Course</label><span class="spanColonSelecter">:</span> &nbsp; 
+      <select name="MyCar" id="mycar" class="selectore" ngModel>
+        <option name="java" id="java" value="java">Java</option>
+        <option name="python" id="python" value="tata">Python</option>
+        <option name="html" id="html" value="indica">HTML</option>
+        <option name="css" id="css" value="maruti">CSS</option>
+      </select>
+    </div>
+
+    
+     <div class="input-box">
+      <span class="icon"></span>
+      <label class="hedingNameLableTextarea" >Write about yourself :</label>
+      <br>
+      <textarea type="textarea" name="textarea" id="textarea"  cols="90" rows="10" placeholder="What you know aboyt technology" ngModel> </textarea>
+    </div>
+
+<div class="input-box">
+      <span class="icon"></span>
+      <button type="submit" name="submit" id="submit" required>SUBMIT NOW</button>
+      <button type="reset" name="reset" id="reset" required>RESET NOW</button>
+    </div>
+    
+  </form>
+</div>

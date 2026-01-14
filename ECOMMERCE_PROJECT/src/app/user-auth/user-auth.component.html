@@ -1,0 +1,39 @@
+<!-- Make Sign-Up Form -->
+<div class="body">
+    <div class="row">
+        <div class="seller-auth">
+            <div *ngIf="!showLogin" class="signup">
+                <h1>User Sign-Up</h1>
+                <form #userSignup="ngForm" (ngSubmit)="signUp(userSignup.value)" class="common-form">
+                    <input class="form-input" type="text" name="name" placeholder="Enter Your Name" ngModel>
+                    <input class="form-input" type="password" name="password" placeholder="Enter Your Password" ngModel>
+                    <input class="form-input" type="email" name="email" placeholder="Enter Your Email" ngModel>
+
+                    <button class="form-button">Sign-UP</button>
+                    <a class="auth-a-colore" (click)="openLogin()"> Already Have Account?<span class="auth-span-colore"> Click to Login</span> </a>
+                </form>
+            </div>
+        </div>
+    </div>
+
+<!-- Make Login Form -->
+    <div class="body">
+        <div class="row">
+            <div class="user-auth">
+                <div *ngIf="showLogin" class="login">
+                    <h1>User Login</h1>
+                    <form #userLogin="ngForm" (ngSubmit)="login(userLogin.value)" class="common-form">
+                        <p class="errorMessage">{{authError}}</p>
+                        <input class="form-input" type="email" name="email" placeholder="Enter Your Email" ngModel #email="ngModel" required> 
+                        <p class="error-input"><span *ngIf="email.invalid && email.touched"> Please Enter valid value  </span></p>
+
+                        <input class="form-input" type="password" name="password" placeholder="Enter Your Password" ngModel #password="ngModel" required>
+                        <p class="error-input"><span *ngIf="password.invalid && password.touched"> Please Enter valid value  </span></p>
+
+                        <button [disabled]="userLogin.invalid" class="form-button">SignUP</button>
+                        <a class="auth-a-colore" (click)="openSignUp()">Don't Have Account? <span class="auth-span-colore">Click to Sign-Up</span> </a>
+                    </form>
+                </div>
+            </div>
+        </div>
+    

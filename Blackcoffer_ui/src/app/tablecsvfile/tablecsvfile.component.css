@@ -1,0 +1,69 @@
+/* Styling for the product list section */
+.product-list {
+    border: 5px solid rgb(200, 192, 192);
+    background-color: whitesmoke;
+    position: relative;
+    bottom: 18px;
+}
+
+/* Styling for the sidebar section */
+.sidebar {
+    /* Background color and padding for the sidebar */
+    background-color: whitesmoke;
+    padding: 5px;
+}
+
+/* Styling for a flexible container */
+.d-flex {
+    border: 0px solid rgb(200, 192, 192);
+    display: block;
+    position: relative;
+    height: 3rem;
+    margin-left: 10rem;
+    margin-right: 10rem;
+}
+
+/* Styling for tables */
+table {
+    background-color: whitesmoke;
+    border-collapse: collapse;
+    min-width: max-content;
+}
+
+/* Styling for table header cells */
+th {
+    position: static;
+    top: 0;
+}
+
+/* Styling for the table wrapper with scrolling */
+.table-wrapper {
+    max-height: 37rem;
+    overflow-x: scroll;
+    overflow-y: scroll;
+    border: 2px solid #575656;
+    box-shadow: 0px 0px 3px black;
+}
+
+/* Styling for table cells (both header and body) */
+table td,
+table th {
+    color: whitesmoke;
+    padding: 10px;
+    text-align: center;
+}
+
+/* Styling for table body cells */
+table tbody td {
+    border: 1px solid #b49d9d;
+    color: black;
+    text-align: center;
+}
+
+/* Styling for table header section */
+table thead {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    background-color: #575656;
+}

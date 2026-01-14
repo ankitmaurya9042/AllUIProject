@@ -1,0 +1,64 @@
+/* Sidebar Styles */
+.sidebar {
+    position: relative;
+    border: 5px solid rgb(200, 192, 192);
+    background-color: whitesmoke;
+    height: 41.2rem;
+    bottom: 18px;
+}
+
+/* Form Styles */
+.formdata {
+    position: relative;
+    border: 0px solid green;
+    margin: 10px;
+    bottom: 8px;
+}
+
+/* Styles for Inline Blocks */
+.d-inline-block {
+    position: relative;
+    width: 100%;
+}
+
+/* Label Styles */
+label {
+    font-weight: 800;
+}
+
+/* Box Styles */
+.box {
+    border-radius: 20px;
+    width: 100%;
+    height: 26px;
+    font-weight: 500;
+    text-align: center;
+}
+
+/* Button Styles */
+.btn {
+    position: relative;
+    width: 100%;
+    margin-top: 10px;
+    padding: 2px;
+    color: whitesmoke;
+    text-shadow: 6px 6px #312d2d;
+    background-color: #312d2d;
+}
+
+/* Hover Styles for Buttons */
+.btn:hover {
+    background-color: black;
+    color: 4px 2px #9e7b7b;
+}
+
+/* Header Color Styles */
+.headcolore {
+    text-align: center;
+    color: black;
+}
+
+/* Hover Styles for Header Color */
+.headcolore:hover {
+    color: #726e6e;
+}

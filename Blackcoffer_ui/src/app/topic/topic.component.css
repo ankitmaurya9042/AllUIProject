@@ -1,0 +1,17 @@
+/* Styling for the topic chart container */
+#topic {
+    border: 5px solid rgb(200, 192, 192);
+    background-color: whitesmoke;
+    position: relative;
+    bottom: 18px;
+    /* Adjusting the position from the bottom */
+}
+
+/* Center aligning the chart within its container */
+.chart {
+    text-align: center;
+    margin-left: auto;
+    /* Center aligning horizontally */
+    margin-right: auto;
+    /* Center aligning horizontally */
+}

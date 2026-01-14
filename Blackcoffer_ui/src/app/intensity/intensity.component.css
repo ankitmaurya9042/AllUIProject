@@ -1,0 +1,21 @@
+/* Styling for the 'intensity' element */
+#intensity {
+    border: 5px solid #c8c0c0;
+    /* Add a 5px solid border with a gray color */
+    background-color: whitesmoke;
+    /* Set the background color to a light gray */
+    position: relative;
+    /* Position the element relative to its normal position */
+    bottom: 18px;
+    /* Move the element 18px from the bottom */
+}
+
+/* Styling for elements with class 'chart' */
+.chart {
+    text-align: center;
+    /* Center-align the text content within the element */
+    margin-left: auto;
+    /* Automatically adjust the left margin for horizontal centering */
+    margin-right: auto;
+    /* Automatically adjust the right margin for horizontal centering */
+}

@@ -1,0 +1,29 @@
+
+
+ .login  {
+    background-color: #605e5e;
+    position: absolute;
+    margin-left:35% ;
+    margin-right: 35%;
+    border: 5px solid black;
+    box-shadow: 0px 0px 5px 5px #844646;
+    text-align: center;
+    margin-bottom: 50%;
+    margin-top: 10%;
+    color: rgb(17, 17, 16);
+    font-weight: bolder;
+} 
+.common-form{
+    margin-right: 10px;
+    margin-bottom: 25px;
+}
+
+.auth-a-colore{
+    margin-top: 20px;
+    font-weight: bold;
+    font-size: 14px;
+    
+}
+.auth-span-colore{
+ color: red;
+}

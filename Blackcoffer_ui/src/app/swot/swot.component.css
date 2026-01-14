@@ -1,0 +1,15 @@
+/* Styling for the SWOT section */
+#swot {
+    border: 5px solid rgb(200, 192, 192);
+    background-color: whitesmoke;
+    position: relative;
+    bottom: 18px;
+    /* Adjust the distance from the bottom as needed */
+}
+
+/* Common styling for charts */
+.chart {
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+}

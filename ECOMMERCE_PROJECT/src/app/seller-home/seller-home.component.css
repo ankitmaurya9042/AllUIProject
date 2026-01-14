@@ -1,0 +1,36 @@
+table{
+    text-align: center;
+    color:  rgb(231, 229, 233);
+    background-color: rgb(85, 78, 78);
+    border-collapse: collapse;
+}
+table td, table th{
+    border: 3px solid black;
+    padding:10px ;
+    min-height: 160px;
+    
+}
+img{
+
+    height:100px;
+    width: 200px;
+    
+}
+.edit-link{
+ margin-right: 10px;
+ font-size: 50px;
+ padding: 10px;  
+ color: rgb(15, 132, 15);
+}
+.edit-link:hover{
+    color: blueviolet;
+}
+
+.delete-link{  
+    font-size: 50px;  
+    color:red;
+}
+.delete-link:hover{
+    color: brown;
+    
+}

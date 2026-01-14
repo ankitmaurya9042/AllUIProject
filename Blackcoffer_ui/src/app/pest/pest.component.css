@@ -1,0 +1,20 @@
+/* Styling for the PESTLE section */
+#pestle {
+    border: 5px solid rgb(200, 192, 192);
+    /* Add a 5px solid border with a specific RGB color */
+    background-color: whitesmoke;
+    /* Set the background color to 'whitesmoke' */
+    position: relative;
+    bottom: 18px;
+    /* Position the section 18px from the bottom */
+}
+
+/* Styling for the chart container */
+.chart {
+    text-align: center;
+    /* Center-align text within the container */
+    margin-left: auto;
+    /* Automatically set left margin for centering */
+    margin-right: auto;
+    /* Automatically set right margin for centering */
+}

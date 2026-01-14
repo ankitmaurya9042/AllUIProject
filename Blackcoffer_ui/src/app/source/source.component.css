@@ -1,0 +1,21 @@
+/* Styling for the source component */
+#source {
+    border: 5px solid rgb(200, 192, 192);
+    /* Add a border with specified color */
+    background-color: whitesmoke;
+    /* Set the background color */
+    position: relative;
+    /* Positioning context for child elements */
+    bottom: 18px;
+    /* Adjust the vertical position */
+}
+
+/* Styling for the content within the component */
+.chart {
+    text-align: center;
+    /* Center-align the text within the container */
+    margin-left: auto;
+    /* Auto margin on the left side for centering */
+    margin-right: auto;
+    /* Auto margin on the right side for centering */
+}

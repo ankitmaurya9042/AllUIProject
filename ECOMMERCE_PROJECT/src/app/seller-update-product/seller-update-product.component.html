@@ -1,0 +1,17 @@
+<div class="edit-product">
+    
+    <form #editProduct="ngForm" (ngSubmit)="edit(editProduct.value)"  class="common-form">
+        <h1 class="hedding" style="text-align: center;">Update Product </h1>
+        <h3 class="h_smsEror">{{productMessage}}</h3>
+        <!-- yaha hum iska style dalne ke liye likh rahe hai h4 ka  -->
+         <h3 class="productMessage"></h3>
+         <!-- ngModel=”{{productData?.name}}” ka use karke hum data ko form ke upar le ate hai  -->
+        <input class="form-input" type="text" name="name" placeholder="Enter Product Name" ngModel="{{productData?.name}}">
+        <input class="form-input" type="text" name="price" placeholder="Enter Product Price" ngModel="{{productData?.price}}">
+        <input class="form-input" type="text" name="color" placeholder="Enter Product Color" ngModel="{{productData?.color}}">
+        <input class="form-input" type="text" name="category" placeholder="Enter Product Category" ngModel="{{productData?.category}}">
+        <textarea class="form-input" type="text" name="description" placeholder="Enter Product Description" ngModel="{{productData?.description}}"></textarea>
+        <input class="form-input" type="text" name="image" placeholder="Enter Product Image" ngModel="{{productData?.image}}">
+        <button class="form-button" >Update Product</button>
+    </form>
+</div>

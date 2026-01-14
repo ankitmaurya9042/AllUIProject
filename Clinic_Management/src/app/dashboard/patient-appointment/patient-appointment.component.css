@@ -1,0 +1,19 @@
+
+table{
+    text-align: center;
+    color:  rgb(231, 229, 233);
+    background-color: rgb(85, 78, 78);
+    background-color: #3f3030;
+    border-collapse: collapse;
+}
+table td, table th{
+    border: 3px solid black;
+    padding:10px ;
+    min-height: 160px;
+    
+}
+
+.heading{
+    font-size: 2em;
+    
+}

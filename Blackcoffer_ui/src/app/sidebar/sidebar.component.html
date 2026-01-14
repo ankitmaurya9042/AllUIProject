@@ -1,0 +1,192 @@
+<!-- Sidebar containing the filter form -->
+<div class="sidebar">
+    <!-- Form starts here -->
+    <form [formGroup]="formData" (ngSubmit)="onSubmit()" class="formdata">
+
+        <!-- Intensity Dropdown -->
+        <div ngbDropdown class="d-inline-block">
+            <label>Intensity</label>
+            <select formControlName="intensity" name="intensity" id="intensity" class="box">
+                <!-- Default "All" option -->
+                <option value="">
+                    <h1>All</h1>
+                </option>
+                <!-- Iterate through intensityData to populate dropdown options -->
+                <option value={{data}} *ngFor="let data of intensityData">
+                    <h1>{{data}} </h1>
+                </option>
+            </select>
+        </div>
+
+        <!-- Likelihood Dropdown -->
+        <div ngbDropdown class="d-inline-block">
+            <label>Likelihood</label>
+            <select formControlName="likelihood" name="likelihood" id="likelihood" class="box">
+                <option value="">
+                    <!-- Default "All" option -->
+                    <h1>All</h1>
+                </option>
+                <!-- Iterate through likelihoodData to populate dropdown options -->
+                <option value={{data}} *ngFor="let data of likelihoodData">
+                    {{data.substring(0,20)}}
+                </option>
+            </select>
+        </div>
+
+        <!-- Sector Dropdown -->
+        <div ngbDropdown class="d-inline-block">
+            <label>Sector</label>
+            <select formControlName="sector" name="sector" id="sector" class="box" ngModel>
+                <option value="">
+                    <!-- Default "All" option -->
+                    <h1>All</h1>
+                </option>
+                <!-- Iterate through sectorData to populate dropdown options -->
+                <option value={{data}} *ngFor="let data of sectorData">
+                    <h1>{{data}} </h1>
+                </option>
+            </select>
+        </div>
+
+        <!-- Source Dropdown -->
+        <div ngbDropdown class="d-inline-block">
+            <label>Source</label>
+            <select formControlName="source" name="source" id="source" class="box" ngModel>
+                <option value="">
+                    <!-- Default "All" option -->
+                    <h1>All</h1>
+                </option>
+                <!-- Iterate through sourceData to populate dropdown options -->
+                <option value={{data}} *ngFor="let data of sourceData">
+                    {{data.substring(0,20)}}
+                </option>
+            </select>
+        </div>
+
+        <!-- Relevance Dropdown -->
+        <div ngbDropdown class="d-inline-block">
+            <label>Relevance</label>
+            <select formControlName="relevance" id="relevance" class="box" ngModel>
+                <option value="">
+                    <!-- Default "All" option -->
+                    <h1>All</h1>
+                </option>
+                <!-- Iterate through relevanceData to populate dropdown options -->
+                <option value={{data}} *ngFor="let data of relevanceData">
+                    <h1>{{data}} </h1>
+                </option>
+            </select>
+        </div>
+
+        <!-- End_Year Dropdown -->
+        <div ngbDropdown class="d-inline-block">
+            <label>End_Year</label>
+            <select formControlName="year" id="year" class="box" ngModel>
+                <option value="">
+                    <!-- Default "All" option -->
+                    <h1>All</h1>
+                </option>
+                <!-- Iterate through yearData to populate dropdown options -->
+                <option value={{data}} *ngFor="let data of yearData">
+                    <h1>{{data}} </h1>
+                </option>
+            </select>
+        </div>
+
+        <!-- Country Dropdown -->
+        <div ngbDropdown class="d-inline-block">
+            <label>Country</label>
+            <select formControlName="country" id="country" class="box" ngModel>
+                <option value="">
+                    <!-- Default "All" option -->
+                    <h1>All</h1>
+                </option>
+                <!-- Iterate through countryData to populate dropdown options -->
+                <option value={{data}} *ngFor="let data of countryData">
+                    <h1>{{data}}</h1>
+                </option>
+            </select>
+        </div>
+
+        <!-- SWOT Dropdown -->
+        <div ngbDropdown class="d-inline-block">
+            <label>SWOT</label>
+            <select formControlName="swot" id="swot" class="box" ngModel>
+                <option value="">
+                    <!-- Default "All" option -->
+                    <h1>All</h1>
+                </option>
+                <!-- Iterate through swotData to populate dropdown options -->
+                <option value={{data}} *ngFor="let data of swotData">
+                    {{data.substring(0,20)}}
+                </option>
+            </select>
+        </div>
+
+        <!-- PEST Dropdown -->
+        <div ngbDropdown class="d-inline-block">
+            <label>PEST</label>
+            <select formControlName="pestle" id="pestle" class="box" ngModel>
+                <option value="">
+                    <!-- Default "All" option -->
+                    <h1>All</h1>
+                </option>
+                <!-- Iterate through pestleData to populate dropdown options -->
+                <option value={{data}} *ngFor="let data of pestleData">
+                    {{data.substring(0,20)}}
+                </option>
+            </select>
+        </div>
+
+        <!-- Topics Dropdown -->
+        <div ngbDropdown class="d-inline-block">
+            <label>Topics</label>
+            <select formControlName="topics" id="topics" class="box" ngModel>
+                <option value="">
+                    <!-- Default "All" option -->
+                    <h1>All</h1>
+                </option>
+                <!-- Iterate through topicsData to populate dropdown options -->
+                <option value={{data}} *ngFor="let data of topicsData">
+                    <h1>{{data}} </h1>
+                </option>
+            </select>
+        </div>
+
+        <!-- Region Dropdown -->
+        <div ngbDropdown class="d-inline-block">
+            <label>Region</label>
+            <select formControlName="region" id="region" class="box" ngModel>
+                <option value="">
+                    <!-- Default "All" option -->
+                    <h1>All</h1>
+                </option>
+                <!-- Iterate through regionData to populate dropdown options -->
+                <option value={{data}} *ngFor="let data of regionData">
+                    {{data.substring(0,20)}}
+                </option>
+            </select>
+        </div>
+
+        <!-- City Dropdown -->
+        <div ngbDropdown class="d-inline-block">
+            <label>City</label>
+            <select formControlName="city" name="city" id="city" class="box" ngModel>
+                <option value="">
+                    <!-- Default "All" option -->
+                    <h1>All</h1>
+                </option>
+                <!-- Iterate through cityData to populate dropdown options -->
+                <option value={{data}} *ngFor="let data of cityData">
+                    {{data.substring(0,20)}}
+                </option>
+            </select>
+        </div>
+
+        <!-- Submit Button -->
+        <div class="d-inline-block">
+            <!-- Submit button triggers the onSubmit() method -->
+            <button type="submit" class="btn btn-secondary btn-lg">Submit</button>
+        </div>
+    </form>
+</div>

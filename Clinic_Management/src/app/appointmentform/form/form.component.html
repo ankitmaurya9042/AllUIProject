@@ -1,0 +1,16 @@
+
+<div class="add-aptdetails">
+    <form #addAppointment="ngForm" (ngSubmit)="submitAppointment(addAppointment.value)" class="common-form" >
+        <h1 class="hedding" style="text-align: center;">  <b>Appointment Form</b>  </h1>
+        <input class="form-input" type="id" name="id" placeholder="Enter Patient Id" ngModel required>
+        <input class="form-input" type="text" name="name" placeholder="Enter Patient Name" ngModel required>
+        <input class="form-input" type="email" name="email" placeholder="Enter Patient Email" ngModel required>
+        <input class="form-input" type="phone" name="phone" placeholder="Enter Patient Phone No." ngModel required>
+        <input class="form-input" type="date" name="date" placeholder="Enter Patient date" ngModel required>
+        <input class="form-input" type="time" name="time" placeholder="Enter Patient Apt Time" ngModel required>
+        <input class="form-input" type="text" name="problem" placeholder="Enter Patient Problem" ngModel required> 
+        
+        
+        <button class="form-button">Appointment Submit</button>
+    </form>
+</div>

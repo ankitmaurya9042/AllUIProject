@@ -1,0 +1,16 @@
+.container{
+    display: flex;
+
+    width: 100%;
+}
+
+.leftbox{
+    width: 50%;
+
+}
+
+.rightbox{
+    width: 50%;
+    margin-left: 25px;
+    margin-top: 5em;
+}

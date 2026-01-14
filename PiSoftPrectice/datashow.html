@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Show you From Data Value</title>
+</head>
+<body>
+     <h1>Submitted Application Data</h1>
+  <div id="output"></div>
+
+  <script>
+    // Get data from localStorage
+    const data = JSON.parse(localStorage.getItem("formData"));
+
+    if (data) {
+      document.getElementById("output").innerHTML = `
+        <p><strong>First Name:</strong> ${data.firstName}</p>
+        <p><strong>Last Name:</strong> ${data.lastName}</p>
+        <p><strong>Date of Birth:</strong> ${data.dob}</p>
+        <p><strong>Age:</strong> ${data.age}</p>
+        <p><strong>Gender:</strong> ${data.gender}</p>
+        <p><strong>Email:</strong> ${data.email}</p>
+        <p><strong>Position:</strong> ${data.position}</p>
+        <p><strong>Languages:</strong> ${data.languages.join(", ")}</p>
+        <p><strong>Password:</strong> ${data.password}</p>
+      `;
+    } else {
+      document.getElementById("output").innerHTML = `<p>No data found!</p>`;
+    }
+  </script>
+</body>
+</html>

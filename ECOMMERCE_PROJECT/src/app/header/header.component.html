@@ -1,0 +1,45 @@
+<nav class="nav">
+    <!-- jab koi logo pe click kare to redirect hoke home page pe jana chahiye -->
+    <h1> <a routerLink="/home">SSM</a></h1>
+    <!-- me chahta hu ki search wala area tab dikhe jab me home page pe click karu -->
+    <div *ngIf="manuType==='default'" class="nav-search">
+        <input #searchInput type="text" placeholder="Search for Product" (keyup)="searchProduct($event)" (blur)="hideSearch()"> 
+        <button (click)="submitSearch(searchInput.value)">Search</button>
+        <!-- yaha hum *ngIf use karenge ki jab kuch search ho tabhi dikhe ni to ni dikhe search suggestion iske liye hum *ngIf use karenge 
+        searchResult me data hoga tabhi dikhe ni to ni dikhe ,ab hame ise khali bhi karna hoga to hume ts me jana hoga ise pahle hume input me ek 
+    ek (blur)=hideSearch() ke name se function create karna hoga-->
+        <ul class="suggeested-result" *ngIf="searchResualt">
+            <li *ngFor="let item of searchResualt">
+                <a (mousedown)="redirectToDetails(item.id)">{{item.name}}</a>
+            </li>
+        </ul>
+    </div>
+    <!-- yaha hum ngSwitch ka use karenge or coondition lagayenge agar hame "default" mile tab hame manu(seller,home,login,cart) wala page dikhe  -->
+    <div [ngSwitch]="manuType">
+    <ul *ngSwitchCase="'default'">
+        <!-- Angular ke andar href ni likhte, hum routerLink  likhte hai-->
+        <li><a routerLink="/seller-auth">Seller</a></li>
+        <li><a routerLink="/home">Home</a></li>
+        <li><a routerLink="/user-auth">Login/Sign-up</a></li>
+        <li><a href="">Cart({{cartItem}})</a></li>
+    </ul>
+<!-- yaha hum user ke liye code likh rahe hai jese hi signup ho jaye to logout ka name dikhna chahiye -->
+        <ul *ngSwitchCase="'user'">
+            <!-- Angular ke andar href ni likhte, hum routerLink  likhte hai-->
+            <li><a routerLink="/seller-auth">Seller</a></li>
+            <li><a routerLink="/home">Home</a></li>
+            <!-- Logout ke sath sath user ka name dikhna chaiye  -->
+            <li><a routerLink="/user-auth">{{userName|titlecase }}</a></li>
+            <li><a (click)="userLogout()">Logout</a></li>
+            <li><a href="">Cart({{cartItem}})</a></li>
+        </ul>
+    
+        <ul *ngSwitchCase="'seller'">
+            <!-- Angular ke andar href ni likhte, hum routerLink  likhte hai-->
+            <li><a routerLink="seller-add-product">Add Product</a></li>
+            <li><a routerLink="seller-home">Product List</a></li>
+            <li><a (click)="logout()">Logout</a></li>
+            <li class="nameCircal"><a  href="">{{sellerName | titlecase}}</a></li>
+        </ul>
+        </div>
+</nav>

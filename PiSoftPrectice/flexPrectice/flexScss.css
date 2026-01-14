@@ -1,0 +1,103 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/* --------felx by self css--------- */
+.task {
+    border: 2px solid black;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    min-height: 70vh;
+    background: #fff;
+}
+
+.taskBox {
+    width: 280px;
+    height: 350px;
+    border: 2px solid #000;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+/* .taskBox {
+  width: 280px;
+   text-align: center;
+   border-radius: 8px;
+    padding: 30px 20px;
+    transition: 0.3s ease;
+ } */
+.taskBox:hover {
+    background-color: red;
+}
+
+.taskBox:hover i,
+.taskBox:hover h1,
+.taskBox:hover p {
+    color: white;
+}
+
+.taskBox:hover button {
+    color: red;
+    background-color: white;
+
+}
+
+.taskBox i {
+    font-size: 60px;
+    margin-bottom: 15px;
+}
+
+.fa-twitter {
+    color: #1da1f2;
+}
+
+.fa-instagram {
+    color: #e4405f;
+}
+
+.fa-youtube {
+    color: #ff0000;
+}
+
+.taskBox h1 {
+    font-size: 28px;
+    margin: 10px 0;
+    color: #333;
+    font-weight: bold;
+}
+
+
+.taskBox p {
+    font-size: 16px;
+    text-align: center;
+    color: #555;
+    padding: 0 15px;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+
+.taskBox button {
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+
+.taskBox button:hover {
+    background-color: white;
+}

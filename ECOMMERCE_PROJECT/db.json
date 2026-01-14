@@ -1,0 +1,203 @@
+{
+  "seller": [
+    {
+      "name": "Ankit",
+      "password": "123456789",
+      "email": "ankitmaurya9042@gmail.com",
+      "id": 1
+    },
+    {
+      "name": "Ankit",
+      "password": "123456789",
+      "email": "ankitmaurya9042@gmail.com",
+      "id": 2
+    },
+    {
+      "name": "",
+      "password": "123456789",
+      "email": "ankitmaurya9042@gmail.com",
+      "id": 3
+    },
+    {
+      "name": "",
+      "password": "123456789",
+      "email": "ankitmaurya9042@gmail.com",
+      "id": 4
+    }
+  ],
+  "products": [
+    {
+      "name": "Apple",
+      "price": "2000",
+      "color": "red",
+      "category": "fruits",
+      "description": "this is good ",
+      "image": "https://post.healthline.com/wp-content/uploads/2021/05/apples-1200x628-facebook.jpg",
+      "id": 1
+    },
+    {
+      "name": "Banana",
+      "price": "100",
+      "color": "yellow",
+      "category": "Fruits",
+      "description": "very testy",
+      "image": "https://previews.123rf.com/images/cepn/cepn2009/cepn200900020/155940267-fresh-banana-isolated-bunch-of-ripe-organic-bananas-on-white-background.jpg",
+      "id": 2
+    },
+    {
+      "name": "Shirt",
+      "price": "100",
+      "color": "white",
+      "category": "Clothes",
+      "description": "this is Cotton clothes",
+      "image": "https://images.bewakoof.com/uploads/grid/app/types-of-shirts-for-men-bewakoof-blog-2-1610963787.jpg",
+      "id": 3
+    },
+    {
+      "name": "Pot cercal",
+      "price": "150",
+      "color": "red",
+      "category": "pot",
+      "description": "making a sand material",
+      "image": "data:image/jpeg;base64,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",
+      "id": 4
+    },
+    {
+      "name": "Coffee Face Wash",
+      "price": "250",
+      "color": "Coffee Color",
+      "category": "Face Wash Product",
+      "description": "Coffee Face Wash for Fresh & Glowing Skin - 100 ml - Natural & 100% Vegan\n",
+      "image": "https://cdn.shopify.com/s/files/1/1454/5188/products/Illeana-ListingCard.jpg?v=1679385937&width=1445",
+      "id": 5
+    }
+  ],
+  "users": [
+    {
+      "name": "",
+      "password": "123456789",
+      "email": "ankitmaurya9042@gmail.com",
+      "id": 1
+    },
+    {
+      "name": "",
+      "password": "123456789",
+      "email": "ankitmaurya9042@gmail.com",
+      "id": 2
+    },
+    {
+      "name": "",
+      "password": "123456789",
+      "email": "ankitmaurya9042@gmail.com",
+      "id": 3
+    },
+    {
+      "name": "",
+      "password": "123456789",
+      "email": "ankitmaurya9042@gmail.com",
+      "id": 4
+    },
+    {
+      "name": "",
+      "password": "123456789",
+      "email": "ankitmaurya9042@gmail.com",
+      "id": 5
+    },
+    {
+      "name": "",
+      "password": "123456789",
+      "email": "ankitmaurya9042@gmail.com",
+      "id": 6
+    },
+    {
+      "name": "",
+      "password": "123456789",
+      "email": "ankitmaurya9042@gmail.com",
+      "id": 7
+    },
+    {
+      "name": "",
+      "password": "123456789",
+      "email": "ankitmaurya9042@gmail.com",
+      "id": 8
+    },
+    {
+      "name": "Ankit",
+      "password": "123456789",
+      "email": "ankitmaurya9042@gmail.com",
+      "id": 9
+    },
+    {
+      "name": "ankit",
+      "password": "123456789",
+      "email": "ankitmaurya9042@gmail.com",
+      "id": 10
+    },
+    {
+      "name": "rajkumar",
+      "password": "123456789",
+      "email": "ankitmaurya9042@gmail.com",
+      "id": 11
+    },
+    {
+      "name": "",
+      "password": "123456789",
+      "email": "ankitmaurya9042@gmail.com",
+      "id": 12
+    },
+    {
+      "name": "",
+      "password": "123456789",
+      "email": "ankitmaurya9042@gmail.com",
+      "id": 13
+    },
+    {
+      "name": "",
+      "password": "123456789",
+      "email": "ankitmaurya9042@gmail.com",
+      "id": 14
+    },
+    {
+      "name": "",
+      "password": "123456789",
+      "email": "ankitmaurya9042@gmail.com",
+      "id": 15
+    },
+    {
+      "name": "",
+      "password": "123456789",
+      "email": "ankitmaurya9042@gmail.com",
+      "id": 16
+    },
+    {
+      "name": "ankit",
+      "password": "123456789",
+      "email": "ankitmaurya9042@gmail.com",
+      "id": 17
+    },
+    {
+      "name": "rajkumar",
+      "password": "123456789",
+      "email": "ankitmaurya9042@gmail.com",
+      "id": 18
+    },
+    {
+      "name": "rajkumar",
+      "password": "123456789",
+      "email": "ankitmaurya9042@gmail.com",
+      "id": 19
+    },
+    {
+      "name": "vinay",
+      "password": "123456789",
+      "email": "ankitmaurya9042@gmail.com",
+      "id": 20
+    },
+    {
+      "name": "anjali",
+      "password": "123456789",
+      "email": "ankitmaurya9042@gmail.com",
+      "id": 21
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+<!-- yaha hum static img ko hata denge or forLoop ka use kar ke hum itrate karenge ek hi data ko  -->
+
+
+<div id="carouselExample" class="carousel slide" *ngIf="popularProducts">
+
+    <div class="carousel-inner" *ngFor="let slide of popularProducts ">
+        <div class="carousel-item active">
+            <!-- photo pe click karenge to hame product-details wale pe le jayegi -->
+            <a routerLink="/productDetails/{{slide.id}}"><img class="product-slide-img" src="{{slide.image}}" class=" w-100" alt="..."></a> 
+        </div> 
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+</div> 
+
+<div class="product-list-wrapper">
+    <h1>Trendy Product</h1>
+    <div class="row">
+        <div class="col-sm-3" *ngFor="let item of trendyProducts">
+            <div class="product-item">
+                <img src="{{item.image}}"
+                    alt="">
+            </div>
+            <div class="product-details">
+                <h6 class="name-head">{{item.name}}</h6>
+                <div class="product-price">
+                    <h6>{{item.price}}</h6>
+                </div>
+                <div class="product-color">
+                    <h6>{{item.color}}</h6>
+                </div>
+            </div>
+            <div class="product-footer">
+                <a routerLink="/productDetails/{{item.id}}">View Details</a>
+                <a href="">Add to Cart</a>
+            </div>
+        </div>
+    </div>
+</div>
+

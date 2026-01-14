@@ -1,0 +1,83 @@
+/* Styling for the sidebar */
+.sidebar {
+    position: relative;
+    border: 5px solid rgb(200, 192, 192);
+    /* Add a 5px solid border with a specific RGB color */
+    background-color: whitesmoke;
+    /* Set the background color to 'whitesmoke' */
+    width: 100%;
+    /* Set the width to 100% of the parent container */
+    margin-bottom: 20px;
+    /* Add a bottom margin of 20px */
+}
+
+/* Styling for the navbar */
+.navbar {
+    border: 0px solid green;
+    /* Remove border */
+}
+
+/* Styling for the logo container */
+.logo_container {
+    border: 0px solid yellow;
+    /* Remove border */
+}
+
+/* Styling for the logo image */
+.logo_img {
+    border: 0px solid rgb(88, 81, 81);
+    /* Remove border */
+    position: relative;
+    width: 20%;
+    /* Set the width to 20% of the parent container */
+    height: 3.5rem;
+    /* Set the height of the logo image */
+}
+
+/* Styling for all images */
+img {
+    border: 0px solid rgb(88, 81, 81);
+    /* Remove border */
+    position: relative;
+    bottom: 28px;
+    /* Move the image 28px from the bottom */
+}
+
+/* Styling for headings with class 'head' */
+.head {
+    border: 0px solid red;
+    /* Remove border */
+    font-size: 2.9rem;
+    /* Set the font size to 2.9rem */
+    position: relative;
+    font-weight: 1000;
+    /* Set the font weight to 1000 (bold) */
+    text-shadow: 2px 4px #9e7b7b;
+    /* Add a text shadow with specific offsets and color */
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    /* Set font family */
+}
+
+/* Styling for buttons with class 'btn' */
+.btn  {
+    border: 0px solid black;
+    /* Remove border */
+    display: inline;
+    /* Set the display to inline */
+    border-radius: 5px;
+    /* Add a border-radius of 5px */
+    text-align: center;
+    font-weight: 1000;
+    /* Set the font weight to 1000 (bold) */
+    font-size: 18px;
+    /* Set the font size to 18px */
+    margin: 1.2px;
+    /* Add a margin of 1.2px */
+   
+}
+
+/* Styling for navigation links on hover */
+.nav-link:hover {
+    background-color: aliceblue;
+    /* Change background color on hover */
+}

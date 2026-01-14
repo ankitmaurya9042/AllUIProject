@@ -1,0 +1,16 @@
+<div class="add-product">
+    
+    <form #addProduct="ngForm" (ngSubmit)="submit(addProduct.value)" class="common-form">
+        <h1 class="hedding" style="text-align: center;">Add New Product </h1>
+        <!-- yaha hum iska style dalne ke liye likh rahe hai h4 ka  -->
+         <h3 class="productMessage">{{addProductMessage}}</h3>
+        <input class="form-input" type="text" name="name" placeholder="Enter Product Name" ngModel>
+        <input class="form-input" type="text" name="price" placeholder="Enter Product Price" ngModel>
+        <input class="form-input" type="text" name="color" placeholder="Enter Product Color" ngModel>
+        <input class="form-input" type="text" name="category" placeholder="Enter Product Category" ngModel>
+
+        <textarea class="form-input" type="text" name="description" placeholder="Enter Product Description" ngModel></textarea>
+        <input class="form-input" type="text" name="image" placeholder="Enter Product Image" ngModel>
+        <button class="form-button">Add Product</button>
+    </form>
+</div>

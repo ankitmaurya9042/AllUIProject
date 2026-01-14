@@ -1,0 +1,37 @@
+<div class="body">
+    <div class="row">
+        <div class="seller-auth">
+            <div *ngIf="showLogin" class="signup">
+                <h1>Seller Sign-Up</h1>
+                <form #sellerSignup="ngForm" (ngSubmit)="signUp(sellerSignup.value)" class="common-form">
+                    <input class="form-input" type="text" name="name" placeholder="Enter Your Name" ngModel>
+                    <input class="form-input" type="password" name="password" placeholder="Enter Your Password" ngModel>
+                    <input class="form-input" type="email" name="email" placeholder="Enter Your Email" ngModel>
+
+                    <button class="form-button">SignUP</button>
+                    <a class="auth-a-colore" (click)="openLogin()"> Already Have Account?<span class="auth-span-colore">
+                            Click to Login</span> </a>
+                </form>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Login Area -->
+    <!-- <div *ngIf="showLogin" >
+        <app-login ></app-login>
+    </div> -->
+
+ <!-- Login Area -->
+     <div *ngIf="!showLogin" class="login">
+        <h1>Seller Login</h1>
+        <h5 class="error">{{authError}}</h5>
+        <form #sellerLogin="ngForm" (ngSubmit)="login(sellerLogin.value)" class="common-form">
+            <input class="form-input" type="email" name="email" placeholder="Enter Your Email" ngModel>
+            <input class="form-input" type="password" name="password" placeholder="Enter Your Password" ngModel>
+
+            <button class="form-button">Login</button>
+            <a class="auth-a-colore" (click)="openSignUp()">Don't Have Account? <span class="auth-span-colore">Click to Sign-Up</span> </a>
+        </form>
+    </div>
+</div>

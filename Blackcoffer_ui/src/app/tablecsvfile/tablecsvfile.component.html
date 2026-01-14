@@ -1,0 +1,89 @@
+<div class="row">
+  <!-- Sidebar column -->
+  <div class="col-3 side">
+    <!-- Include the app-sidebar component and listen for sidebar data changes -->
+    <app-sidebar (sendSidebarDataToTable)="takeSiadebarData($event)"></app-sidebar>
+  </div>
+
+  <!-- Product list column -->
+  <div class="col-9 side">
+    <!-- Product list container -->
+    <div class="product-list">
+      <div class="container-fluid">
+        <!-- Search form in the sidebar -->
+        <div class="sidebar">
+          <form class="d-flex" role="search">
+            <input class="form-control" type="text" name="search" placeholder="Search" aria-label="Search"
+              [(ngModel)]="csvFileData">
+          </form>
+        </div>
+      </div>
+
+      <!-- Table wrapper with scrolling -->
+      <div class="outer-wrapper">
+        <div class="table-wrapper">
+          <!-- Data table -->
+          <table>
+            <!-- Table header -->
+            <thead>
+              <!-- Header row with column titles -->
+              <tr style="color: white">
+                <th> ID</th>
+                <th>End_year</th>
+                <th>Citylng</th>
+                <th>Citylat</th>
+                <th>Intensity </th>
+                <th>Sector</th>
+                <th>Topic</th>
+                <th>Insight</th>
+                <th> Swot</th>
+                <th>URL</th>
+                <th>Region</th>
+                <th>Start_year</th>
+                <th>Impact</th>
+                <th>Added</th>
+                <th>Published</th>
+                <th>City</th>
+                <th>Country</th>
+                <th> Relevance</th>
+                <th> Pestle</th>
+                <th> Source</th>
+                <th> Title</th>
+                <th> Likelihood</th>
+              </tr>
+            </thead>
+
+            <!-- Table body -->
+            <tbody>
+              <!-- Iterate over each CSV data item and display it in a row -->
+              <tr *ngFor="let csvData of items | filter:csvFileData">
+                <td>{{ csvData.id }}</td>
+                <td>{{ csvData.end_year }}</td>
+                <td>{{csvData.citylng}}</td>
+                <td>{{csvData.citylat}}</td>
+                <td>{{csvData.intensity}}</td>
+                <td>{{csvData.sector}}</td>
+                <td>{{csvData.topic}}</td>
+                <td>{{csvData.insight}}</td>
+                <td>{{csvData.swot}}</td>
+                <td>{{csvData.url}}</td>
+                <td>{{csvData.region}}</td>
+                <td>{{csvData.start_year}}</td>
+                <td>{{csvData.impact}}</td>
+                <td>{{csvData.added}}</td>
+                <td>{{csvData.published}}</td>
+                <td>{{csvData.city}}</td>
+                <td>{{csvData.country}} </td>
+                <td>{{csvData.relevance}}</td>
+                <td>{{csvData.pestle}}</td>
+                <td>{{csvData.source}}</td>
+                <td>{{csvData.title}}</td>
+                <td>{{csvData.likelihood}}</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

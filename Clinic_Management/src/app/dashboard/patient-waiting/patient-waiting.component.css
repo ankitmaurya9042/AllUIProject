@@ -1,0 +1,15 @@
+table, th, td{
+    border: 1px solid rgb(132, 132, 236);
+        border-collapse: collapse;
+        background-color: #3f3030;
+}
+
+button{
+    border-radius:10px;
+    margin-right: 2px;
+    font-size: 15px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+  }
+  button:hover{
+    background-color: rgb(128, 83, 83);
+  }

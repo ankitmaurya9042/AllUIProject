@@ -1,0 +1,33 @@
+/* Styling for the sidebar */
+.sidebar {
+    display: block;
+    /* Display as block element */
+    margin-top: 0.5rem;
+    /* Top margin of 0.5rem */
+    border: 0.4em solid rgb(200, 192, 192);
+    /* Border with specified color */
+    width: 69rem;
+    /* Width of 69rem */
+    height: 5rem;
+    /* Height of 5rem */
+    background-color: whitesmoke;
+    /* Background color as whitesmoke */
+}
+
+/* Styling for a flex container */
+.d-flex {
+    border: 0px solid red;
+    /* Border with no color (0px) */
+    display: block;
+    /* Display as block element */
+    position: relative;
+    /* Position set to relative */
+    height: 3rem;
+    /* Height of 3rem */
+    margin-top: 0.5rem;
+    /* Top margin of 0.5rem */
+    margin-left: 10rem;
+    /* Left margin of 10rem */
+    margin-right: 10rem;
+    /* Right margin of 10rem */
+}

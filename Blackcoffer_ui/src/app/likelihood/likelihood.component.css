@@ -1,0 +1,22 @@
+/* Styling for the 'likelihood' element */
+#likelihood {
+    border: 5px solid rgb(200, 192, 192);
+    /* Add a 5px solid border with a specific RGB color */
+    background-color: whitesmoke;
+    /* Set the background color to 'whitesmoke' */
+    position: relative;
+    /* Position the element relative to its normal position */
+    bottom: 18px;
+    /* Move the element 18px from the bottom */
+}
+
+/* Styling for elements with class 'chart' */
+.chart {
+    text-align: center;
+    /* Center-align the text content within the element */
+    margin-left: auto;
+    /* Automatically adjust the left margin for horizontal centering */
+    margin-right: auto;
+    /* Automatically adjust the right margin for horizontal centering */
+    /* You can add more styles or comments here if needed */
+}

@@ -1,0 +1,24 @@
+<!-- Outermost container that spans the entire viewport -->
+<div class="container-fluid">
+  <div class="row">
+    <div>
+      <!-- Nested div for organizing content -->
+
+      <!-- Row for the navigation filter -->
+      <div class="row">
+        <div class="col nav_filter">
+          <!-- Include a custom component for navigation filtering -->
+          <app-navebar-filter></app-navebar-filter>
+        </div>
+      </div>
+
+      <!-- Row for the router outlet (content area) -->
+      <div class="row">
+        <div class="col">
+          <!-- Placeholder for dynamically loaded components based on routes -->
+          <router-outlet></router-outlet>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

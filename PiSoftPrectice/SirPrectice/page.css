@@ -1,0 +1,126 @@
+ body {
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    background-color: #f5f5f5;
+  }
+.hedad{
+   position: relative;
+   top: 250px;
+   height: 400px;
+}
+  
+  header {
+    /* border: 2px solid red; */
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    /* padding: 80px 20px 40px; */
+    background-color: #f5f5f5;
+   
+     /* box-shadow: inset; */
+
+  }
+
+  header h1 {
+    font-size: 36px;
+    letter-spacing: 10px;
+    margin-bottom: 10px;
+  }
+
+  header p {
+    color: gray;
+    letter-spacing: 2px;
+  }
+
+  nav {
+    /* position: sticky;
+    top: 0; */
+    background-color: white;
+    box-shadow: 20px 20px 20px 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    z-index: 100;
+      /* display: flex; */
+    /* justify-content: center; */
+    /* justify-content: space-around; */
+  }
+
+  nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    justify-content: space-around;
+    /* margin: 0;
+    padding: 0; */
+  }
+
+  nav ul li {
+    /* margin: 0 150px; */
+      /* display: flex;
+    justify-content: center;
+    justify-content: space-around; */
+  }
+
+  nav ul li a {
+    display: block;
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    padding: 15px 0;
+    /* transition: 0.3s; */
+  }
+
+  /* nav ul li a:hover {
+    color: #007bff;
+    border-bottom: 2px solid #007bff;
+  } */
+
+/* 
+ body {
+    font-family: "Poppins", sans-serif;
+    background-color: #f5f5f5;
+  }
+   /* final css task */
+/* .sirtaks1{ */
+    /* background-color: rgb(227, 211, 211); */
+    /* display: flex;
+    flex-direction: column;
+    justify-content:space-evenly;
+    align-items: center;
+    height: 500px;
+} */
+/* p{
+    border: 2px solid red;
+  pos
+    text-align: center;
+} */
+
+/* .sirtask12{
+     display: flex;
+     flex-direction: column;
+   
+}  */
+
+/* nav ul { */
+  /* border: 2px solid red; */
+  /* list-style: none;    
+  text-align: center;   
+} */
+
+/* nav ul li { */
+    /* border: 2px solid red; */
+  /* display: inline-block; 
+  position: relative;
+  margin: 0 120px;        
+} */
+
+/* nav ul li a {
+  text-decoration: none; 
+  color:black; */
+  /* background: #0077ff; */
+  /* padding: 8px 15px; */
+  /* border-radius: 5px; */
+/* } */
+/* 
+nav ul li a:hover { */
+  /* background: #0055cc; */
+/* }  */

@@ -1,0 +1,39 @@
+<!-- Navigation bar with a search form -->
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <div class="sidebar">
+      <div>
+        <!-- Search form -->
+        <form class="d-flex" role="search">
+          <!-- Input field for search -->
+          <input class="form-control" type="text" name="search" placeholder="Search" aria-label="Search"
+            [(ngModel)]="searchDataText">
+        </form>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- Displaying items using ngFor and filtering based on searchDataText -->
+<div *ngFor="let item of items | filter:searchDataText">
+  <p>
+    <!-- Displaying item attributes -->
+    {{ item.id }}
+    {{ item.end_year }},
+    {{ item.citylng }},
+    {{ item.citylat }},
+    {{ item.intensity }},
+    {{ item.sector }},
+    {{ item.topic }},
+    {{ item.swot }},
+    {{ item.url }},
+    {{ item.region }},
+    {{ item.start_year }},
+    {{ item.impact }},
+    {{ item.added }},
+    {{ item.published }},
+    {{ item.city }},
+    {{ item.country }},
+    {{ item.relevance }},
+  </p>
+</div>

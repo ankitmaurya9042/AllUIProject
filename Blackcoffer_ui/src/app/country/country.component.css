@@ -1,0 +1,21 @@
+/* Styling for the element with ID "city" */
+#country {
+    /* Adding a pink border with solid line style */
+    border: 5px solid rgb(200, 192, 192);
+    /* Setting the background color to light gray */
+    background-color: whitesmoke;
+    /* Positioning the element relative to its normal position */
+    position: relative;
+    /* Moving the element 18 pixels up from its normal position */
+    bottom: 18px;
+}
+
+/* Styling for elements with the class "chart" */
+.chart {
+    /* Centering the text content within the element */
+    text-align: center;
+    /* Automatically distributing left margin space */
+    margin-left: auto;
+    /* Automatically distributing right margin space */
+    margin-right: auto;
+}
